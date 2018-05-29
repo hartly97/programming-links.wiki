@@ -2,7 +2,7 @@
 
 [Rails](https://github.com/hartly97/Michelle-programming-links/wiki/Rails)
 
-[RailsGems](https://github.com/hartly97/Michelle-programming-links/wiki/RailsGems)
+[RailsGems](https://github.com/hartly97/Michelle-programming-links/wiki/Rails-Gems)
 
 [Angular](https://github.com/hartly97/Michelle-programming-links/wiki/Angular)
 
