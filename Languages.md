@@ -2,8 +2,6 @@
 
 [Rails](https://github.com/hartly97/Michelle-programming-links/wiki/Rails)
 
-[RailsGems](https://github.com/hartly97/Michelle-programming-links/wiki/Rails-Gems)
-
 [Angular](https://github.com/hartly97/Michelle-programming-links/wiki/Angular)
 
 [Angular-5-6](https://github.com/hartly97/Michelle-programming-links/wiki/Angular-5-6)
