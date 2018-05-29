@@ -1,4 +1,4 @@
-## [React](https://github.com/hartly97/Michelle-programming-links/wiki/React)## React
+## [React](https://github.com/hartly97/Michelle-programming-links/wiki/React)
 ## Rails
 ### Rails Gems 
 ## Angular
