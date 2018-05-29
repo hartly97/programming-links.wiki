@@ -1,6 +1,6 @@
 ## [Bootstrap 4](https://github.com/hartly97/Michelle-programming-links/wiki/Bootstrap-4)
 ## [jQuery](https://github.com/hartly97/Michelle-programming-links/wiki/jQuery)
 ## [CSS](https://github.com/hartly97/Michelle-programming-links/wiki/CSS)
-## [CSS Grid](https://github.com/hartly97/Michelle-programming-links/wiki/CSS Grid)
+## [CSSGrid](https://github.com/hartly97/Michelle-programming-links/wiki/CSSGrid)
 ## [Usability](https://github.com/hartly97/Michelle-programming-links/wiki/Usability)
 ## [Accessibility](https://github.com/hartly97/Michelle-programming-links/wiki/Accessibility)
