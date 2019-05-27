@@ -1,3 +1,1 @@
-## Documentation
-## Commands
-## Tutorials
+# Cheatsheet
