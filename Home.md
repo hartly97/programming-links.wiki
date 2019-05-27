@@ -20,5 +20,3 @@
 ## [jQuery](https://github.com/hartly97/Michelle-programming-links/wiki/jQuery)
 ## [CSS](https://github.com/hartly97/Michelle-programming-links/wiki/CSS)
 ## [CSSGrid](https://github.com/hartly97/Michelle-programming-links/wiki/CSS-Grid)
-## [Usability](https://github.com/hartly97/Michelle-programming-links/wiki/Usability)
-## [Accessibility](https://github.com/hartly97/Michelle-programming-links/wiki/Accessibility)
