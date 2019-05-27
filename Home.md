@@ -1,6 +1,6 @@
 # Developer Tools, Tips, Help & Tutorials
 
-## [Languages](https://github.com/hartly97/programming-links/wiki/Programming-Languages)
+# [Languages](https://github.com/hartly97/programming-links/wiki/Programming-Languages)
 
 ### [Rails](https://github.com/hartly97/programming-links/wiki/Rails)
 
@@ -15,3 +15,10 @@
 ### [Python](https://github.com/hartly97/Michelle-programming-links/wiki/Python)
 
 # [Design & Style](https://github.com/hartly97/programming-links/wiki/Design-&-Style)
+
+## [Bootstrap 4](https://github.com/hartly97/Michelle-programming-links/wiki/Bootstrap-4)
+## [jQuery](https://github.com/hartly97/Michelle-programming-links/wiki/jQuery)
+## [CSS](https://github.com/hartly97/Michelle-programming-links/wiki/CSS)
+## [CSSGrid](https://github.com/hartly97/Michelle-programming-links/wiki/CSS-Grid)
+## [Usability](https://github.com/hartly97/Michelle-programming-links/wiki/Usability)
+## [Accessibility](https://github.com/hartly97/Michelle-programming-links/wiki/Accessibility)
