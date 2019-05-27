@@ -1,8 +1,4 @@
-## Documentation
-## Commands
-## Tutorials
-
-jQuery.scrollTo
+### jQuery.scrollTo
 
 This plugin requires jQuery.scrollTo. In order to use jQuery.scrollTo 2.0 you need to update jQuery.localScroll to 1.4.0 and above.
 
