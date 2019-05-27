@@ -14,3 +14,4 @@
 
 ### [Python](https://github.com/hartly97/Michelle-programming-links/wiki/Python)
 
+# [Design & Style](https://github.com/hartly97/programming-links/wiki/Design-&-Style)
