@@ -16,7 +16,7 @@
 
 # [Design & Style](https://github.com/hartly97/programming-links/wiki/Design-&-Style)
 
-## [Bootstrap 4](https://github.com/hartly97/Michelle-programming-links/wiki/Bootstrap-4)
-## [jQuery](https://github.com/hartly97/Michelle-programming-links/wiki/jQuery)
-## [CSS](https://github.com/hartly97/Michelle-programming-links/wiki/CSS)
-## [CSSGrid](https://github.com/hartly97/Michelle-programming-links/wiki/CSS-Grid)
+### [Bootstrap 4](https://github.com/hartly97/Michelle-programming-links/wiki/Bootstrap-4)
+### [jQuery](https://github.com/hartly97/Michelle-programming-links/wiki/jQuery)
+### [CSS](https://github.com/hartly97/Michelle-programming-links/wiki/CSS)
+### [CSSGrid](https://github.com/hartly97/Michelle-programming-links/wiki/CSS-Grid)
