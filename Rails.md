@@ -1,7 +1,4 @@
-## Documentation
-## Commands
-## Tutorials
-### Migrations
+# Migrations
 
 `rails db:migrate:status`
 
@@ -16,4 +13,4 @@
 `rails db:migrate:redo STEP=3`
 
 
-### [Gems](https://github.com/hartly97/Michelle-programming-links/wiki/Rails-Gems)
+# [Gems](https://github.com/hartly97/Michelle-programming-links/wiki/Rails-Gems)
